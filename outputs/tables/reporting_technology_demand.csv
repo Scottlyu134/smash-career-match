@@ -1,0 +1,60 @@
+onet_soc_code,title,technology,technology_score,technology_rank,source_example_count,is_hot_technology,is_in_demand
+15-2051.01,Business Intelligence Analysts,Excel,4,1,1,1,1
+15-2051.01,Business Intelligence Analysts,Power BI,4,1,1,1,1
+15-2051.01,Business Intelligence Analysts,Python,4,1,1,1,1
+15-2051.01,Business Intelligence Analysts,R,4,1,1,1,1
+15-2051.01,Business Intelligence Analysts,SQL,4,1,8,1,1
+15-2051.01,Business Intelligence Analysts,Tableau,4,1,1,1,1
+15-2051.01,Business Intelligence Analysts,AWS,2,2,1,1,0
+15-2051.01,Business Intelligence Analysts,Azure,2,2,1,1,0
+15-2051.01,Business Intelligence Analysts,Hadoop,2,2,1,1,0
+15-2051.01,Business Intelligence Analysts,Redshift,2,2,1,1,0
+15-2051.01,Business Intelligence Analysts,Spark,2,2,1,1,0
+15-1211.00,Computer Systems Analysts,Excel,4,1,1,1,1
+15-1211.00,Computer Systems Analysts,Python,4,1,1,1,1
+15-1211.00,Computer Systems Analysts,SQL,4,1,9,1,1
+15-1211.00,Computer Systems Analysts,AWS,2,2,2,1,0
+15-1211.00,Computer Systems Analysts,Azure,2,2,1,1,0
+15-1211.00,Computer Systems Analysts,Hadoop,2,2,1,1,0
+15-1211.00,Computer Systems Analysts,R,2,2,1,1,0
+15-1211.00,Computer Systems Analysts,Redshift,2,2,1,1,0
+15-1211.00,Computer Systems Analysts,Spark,2,2,1,1,0
+15-1211.00,Computer Systems Analysts,Tableau,2,2,1,1,0
+15-1242.00,Database Administrators,AWS,4,1,2,1,1
+15-1242.00,Database Administrators,Azure,4,1,1,1,1
+15-1242.00,Database Administrators,Excel,4,1,1,1,1
+15-1242.00,Database Administrators,Hadoop,4,1,1,1,1
+15-1242.00,Database Administrators,Power BI,4,1,1,1,1
+15-1242.00,Database Administrators,Python,4,1,1,1,1
+15-1242.00,Database Administrators,Redshift,4,1,1,1,1
+15-1242.00,Database Administrators,SQL,4,1,14,1,1
+15-1242.00,Database Administrators,Spark,4,1,1,1,1
+15-1242.00,Database Administrators,Tableau,4,1,1,1,1
+15-1242.00,Database Administrators,R,2,2,1,1,0
+15-1243.00,Database Architects,AWS,4,1,2,1,1
+15-1243.00,Database Architects,Azure,4,1,1,1,1
+15-1243.00,Database Architects,Excel,4,1,1,1,1
+15-1243.00,Database Architects,Power BI,4,1,1,1,1
+15-1243.00,Database Architects,Python,4,1,1,1,1
+15-1243.00,Database Architects,SQL,4,1,16,1,1
+15-1243.00,Database Architects,Tableau,4,1,1,1,1
+15-1243.00,Database Architects,Hadoop,2,2,1,1,0
+15-1243.00,Database Architects,R,2,2,1,1,0
+15-1243.00,Database Architects,Redshift,2,2,1,1,0
+15-1243.00,Database Architects,Spark,2,2,1,1,0
+15-1212.00,Information Security Analysts,AWS,4,1,2,1,1
+15-1212.00,Information Security Analysts,Azure,4,1,1,1,1
+15-1212.00,Information Security Analysts,Excel,4,1,1,1,1
+15-1212.00,Information Security Analysts,Python,4,1,1,1,1
+15-1212.00,Information Security Analysts,Hadoop,2,2,1,1,0
+15-1212.00,Information Security Analysts,Redshift,2,2,1,1,0
+15-1212.00,Information Security Analysts,SQL,2,2,7,1,0
+15-1212.00,Information Security Analysts,Spark,2,2,1,1,0
+15-1212.00,Information Security Analysts,Tableau,2,2,1,1,0
+15-2031.00,Operations Research Analysts,Excel,4,1,1,1,1
+15-2031.00,Operations Research Analysts,Python,4,1,1,1,1
+15-2031.00,Operations Research Analysts,Hadoop,2,2,1,1,0
+15-2031.00,Operations Research Analysts,R,2,2,1,1,0
+15-2031.00,Operations Research Analysts,Redshift,2,2,1,1,0
+15-2031.00,Operations Research Analysts,SQL,2,2,4,1,0
+15-2031.00,Operations Research Analysts,Tableau,2,2,1,1,0

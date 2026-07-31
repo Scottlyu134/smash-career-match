@@ -1,0 +1,46 @@
+category,check_name,status,issue_count,expected,actual,details
+schema,required_tables,PASS,0,7 required tables,7 present,All required tables are present.
+schema,required_reporting_views,PASS,0,4 reporting views,4 present,All required reporting views are present.
+schema,required_columns,PASS,0,all required columns,0 missing,All required columns are present.
+schema,required_reporting_view_columns,PASS,0,all required reporting columns,0 missing,All required reporting-view columns are present.
+row_count,occupations_row_count,PASS,0,6,6,occupations contains the expected 6 rows.
+row_count,occupation_skills_row_count,PASS,0,210,210,occupation_skills contains the expected 210 rows.
+row_count,occupation_technologies_row_count,PASS,0,115,115,occupation_technologies contains the expected 115 rows.
+row_count,market_data_row_count,PASS,0,6,6,market_data contains the expected 6 rows.
+row_count,match_results_row_count,PASS,0,6,6,match_results contains the expected 6 rows.
+row_count,match_skill_details_row_count,PASS,0,54,54,match_skill_details contains the expected 54 rows.
+row_count,sensitivity_results_row_count,PASS,0,18,18,sensitivity_results contains the expected 18 rows.
+soc_mapping,onet_soc_format,PASS,0,0 issues,0,All O*NET-SOC codes use the NN-NNNN.NN format.
+soc_mapping,bls_soc_format,PASS,0,0 issues,0,All BLS SOC codes use the NN-NNNN format.
+duplicates,duplicate_occupation_codes,PASS,0,0 issues,0,No duplicate business keys were found.
+duplicates,duplicate_skill_keys,PASS,0,0 issues,0,No duplicate business keys were found.
+duplicates,duplicate_technology_records,PASS,0,0 issues,0,No duplicate business keys were found.
+duplicates,duplicate_market_records,PASS,0,0 issues,0,No duplicate business keys were found.
+duplicates,duplicate_match_ranks,PASS,0,0 issues,0,No duplicate business keys were found.
+completeness,missing_wage_or_employment,PASS,0,0 issues,0,All market rows include wage and employment values.
+completeness,null_required_occupation_values,PASS,0,0 issues,0,No required values are null.
+completeness,null_required_skill_values,PASS,0,0 issues,0,No required values are null.
+completeness,null_required_technology_values,PASS,0,0 issues,0,No required values are null.
+completeness,null_required_match_values,PASS,0,0 issues,0,No required values are null.
+validity,invalid_skill_importance,PASS,0,0 issues,0,All values are within the expected domain.
+validity,invalid_technology_score,PASS,0,0 issues,0,All values are within the expected domain.
+validity,technology_score_flag_mismatch,PASS,0,0 issues,0,All values are within the expected domain.
+validity,invalid_match_scores,PASS,0,0 issues,0,All values are within the expected domain.
+validity,invalid_skill_gaps,PASS,0,0 issues,0,All values are within the expected domain.
+validity,invalid_sensitivity_results,PASS,0,0 issues,0,All values are within the expected domain.
+referential_integrity,foreign_key_integrity,PASS,0,0 issues,0,All foreign-key relationships are valid.
+soc_mapping,mapping_coverage,PASS,0,all 6 target occupations mapped,6 mapped,Coverage is 100%: 5 direct and 1 parent-level mappings.
+soc_mapping,valid_mapping_levels,PASS,0,0 issues,0,All mappings are classified as direct or parent.
+reporting_consistency,sample_profile_occupation_coverage,PASS,0,0 issues,0,The sample profile has one result per occupation.
+reporting_consistency,recommendation_rank_consistency,PASS,0,0 issues,0,Stored recommendation ranks match SQL-calculated ranks.
+reporting_consistency,sensitivity_scenario_coverage,PASS,0,0 issues,0,Every scenario contains all target occupations.
+reporting_consistency,sensitivity_rank_consistency,PASS,0,0 issues,0,Sensitivity ranks match SQL-calculated ranks.
+model_stability,maximum_rank_change,PASS,0,no occupation changes by more than 1 rank,0,Maximum rank change remains one position or less.
+reporting_consistency,occupation_summary_row_count,PASS,0,6,6,Reporting row count matches its source grain.
+reporting_consistency,skill_gap_detail_row_count,PASS,0,54,54,Reporting row count matches its source grain.
+reporting_consistency,technology_demand_row_count,PASS,0,59,59,Reporting row count matches its source grain.
+reporting_consistency,sensitivity_analysis_row_count,PASS,0,18,18,Reporting row count matches its source grain.
+reporting_consistency,occupation_summary_duplicate_grain,PASS,0,0 issues,0,Reporting view preserves its declared grain.
+reporting_consistency,skill_gap_detail_duplicate_grain,PASS,0,0 issues,0,Reporting view preserves its declared grain.
+reporting_consistency,technology_demand_duplicate_grain,PASS,0,0 issues,0,Reporting view preserves its declared grain.
+reporting_consistency,sensitivity_analysis_duplicate_grain,PASS,0,0 issues,0,Reporting view preserves its declared grain.

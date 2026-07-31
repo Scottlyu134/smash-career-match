@@ -1,0 +1,19 @@
+profile_id,scenario,scenario_order,onet_soc_code,title,recommendation_rank,general_skill_weight,technology_weight,general_skill_score,technology_score,overall_score,best_rank,worst_rank,rank_change_range,rank_change_vs_balanced
+sample_learner,skill_heavy,1,15-1243.00,Database Architects,1,0.7,0.3,0.9412834933638906,0.8,0.8988984453547234,1,1,0,0
+sample_learner,skill_heavy,1,15-1242.00,Database Administrators,2,0.7,0.3,0.9521306039617866,0.7272727272727273,0.8846732409550687,2,3,1,1
+sample_learner,skill_heavy,1,15-2051.01,Business Intelligence Analysts,3,0.7,0.3,0.896642386432414,0.7857142857142858,0.8633639562169755,2,3,1,1
+sample_learner,skill_heavy,1,15-1212.00,Information Security Analysts,4,0.7,0.3,0.9250007647024473,0.7079646017699115,0.8598899158226865,4,4,0,0
+sample_learner,skill_heavy,1,15-1211.00,Computer Systems Analysts,5,0.7,0.3,0.9056714384037795,0.7079646017699115,0.846359387413619,5,5,0,0
+sample_learner,skill_heavy,1,15-2031.00,Operations Research Analysts,6,0.7,0.3,0.8371247769880541,0.6666666666666666,0.7859873438916378,6,6,0,0
+sample_learner,balanced,2,15-1243.00,Database Architects,1,0.5,0.5,0.9412834933638906,0.8,0.8706417466819454,1,1,0,0
+sample_learner,balanced,2,15-2051.01,Business Intelligence Analysts,2,0.5,0.5,0.896642386432414,0.7857142857142858,0.8411783360733499,2,3,1,0
+sample_learner,balanced,2,15-1242.00,Database Administrators,3,0.5,0.5,0.9521306039617866,0.7272727272727273,0.8397016656172569,2,3,1,0
+sample_learner,balanced,2,15-1212.00,Information Security Analysts,4,0.5,0.5,0.9250007647024473,0.7079646017699115,0.8164826832361793,4,4,0,0
+sample_learner,balanced,2,15-1211.00,Computer Systems Analysts,5,0.5,0.5,0.9056714384037795,0.7079646017699115,0.8068180200868456,5,5,0,0
+sample_learner,balanced,2,15-2031.00,Operations Research Analysts,6,0.5,0.5,0.8371247769880541,0.6666666666666666,0.7518957218273603,6,6,0,0
+sample_learner,technology_heavy,3,15-1243.00,Database Architects,1,0.3,0.7,0.9412834933638906,0.8,0.8423850480091671,1,1,0,0
+sample_learner,technology_heavy,3,15-2051.01,Business Intelligence Analysts,2,0.3,0.7,0.896642386432414,0.7857142857142858,0.8189927159297242,2,3,1,0
+sample_learner,technology_heavy,3,15-1242.00,Database Administrators,3,0.3,0.7,0.9521306039617866,0.7272727272727273,0.794730090279445,2,3,1,0
+sample_learner,technology_heavy,3,15-1212.00,Information Security Analysts,4,0.3,0.7,0.9250007647024473,0.7079646017699115,0.7730754506496722,4,4,0,0
+sample_learner,technology_heavy,3,15-1211.00,Computer Systems Analysts,5,0.3,0.7,0.9056714384037795,0.7079646017699115,0.7672766527600718,5,5,0,0
+sample_learner,technology_heavy,3,15-2031.00,Operations Research Analysts,6,0.3,0.7,0.8371247769880541,0.6666666666666666,0.7178040997630828,6,6,0,0

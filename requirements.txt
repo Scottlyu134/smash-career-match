@@ -1,0 +1,11 @@
+# Core ETL and analysis
+pandas>=2.2,<4
+numpy>=1.26,<3
+openpyxl>=3.1,<4
+SQLAlchemy>=2.0,<3
+
+# Figures and sensitivity analysis
+matplotlib>=3.8,<4
+
+# Optional: run and inspect the project notebooks
+jupyterlab>=4,<5

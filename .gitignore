@@ -1,0 +1,37 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editor settings
+.vscode/
+
+# macOS
+.DS_Store
+
+# Local databases
+database/*.db
+database/*.sqlite
+
+# Raw and processed data
+data/raw/
+data/processed/
+
+# Generated portfolio outputs
+# Keep the small CSV and PNG artifacts needed for review and Power BI.
+outputs/figures/*
+!outputs/figures/*.png
+outputs/tables/*
+!outputs/tables/*.csv
+
+# Pipeline logs
+logs/*.log
+
+# Environment variables
+.env
