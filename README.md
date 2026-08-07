@@ -16,6 +16,23 @@ The implementation separates:
 
 This is a scoped analytical MVP, not a deployed hiring or career-advising platform.
 
+## Power BI Dashboard
+
+The completed Power BI report turns the pipeline outputs into a three-page interactive portfolio dashboard:
+
+1. **Executive Overview** — recommendation KPIs, occupation ranking, wage-versus-employment context, top-three recommendations, and rank-change stability.
+2. **Skill Gap Analysis** — occupation selection, priority skill gaps, matched skills, learner level versus O*NET importance, and skill-level detail.
+3. **Labor Market Comparison** — wage and employment trade-offs, rank stability across weighting scenarios, wage comparison, and technology importance by occupation.
+
+### Dashboard highlights
+
+- **Database Architects** rank first, with an **85.7% overall match score** and a **$134,700 annual median wage**.
+- **Business Intelligence Analysts** rank second at **83.0%**, using parent-level Data Scientists OEWS estimates where a separate BLS estimate is unavailable.
+- Recommendations are robust across the three tested weighting scenarios: four occupations do not move and the maximum rank change is one position.
+- Skill-gap priority combines the learner's proficiency gap with O*NET occupation importance, making each recommendation explainable and actionable.
+- The labor-market page distinguishes fit from opportunity by comparing recommendation results with national employment and wage measures.
+- The technology matrix shows how demand differs across 11 normalized tools and platforms, including SQL, Python, Power BI, Tableau, Excel, and Azure.
+
 ## Business Questions
 
 The project is designed to answer:
@@ -277,16 +294,13 @@ Current reporting grains and row counts:
 | Technology demand | Occupation × normalized technology | 59 |
 | Sensitivity analysis | Profile × scenario × occupation | 18 |
 
-## Power BI Status
+## Power BI Implementation
 
-The four reporting CSVs are ready for a Power BI model covering:
+The Power BI dashboard has been built and reviewed in Power BI Desktop. It uses the four reporting CSVs as a compact semantic model for the Executive Overview, Skill Gap Analysis, and Labor Market Comparison pages.
 
-- Executive Overview
-- Skill Gap Analysis
-- Labor Market and Technology Comparison
-- Recommendation Stability
+The report includes KPI cards, ranked bar charts, scatter plots, a scenario-stability line chart, an occupation slicer, skill-gap detail, and a technology-importance matrix. Visual titles, axis labels, report theme, and page layout were standardized for portfolio presentation.
 
-The `.pbix` dashboard is intentionally not included yet. It must be built and validated in Power BI Desktop on Windows before the project claims a completed dashboard.
+The `.pbix` file is not currently distributed in the repository. The committed reporting CSVs preserve the dashboard inputs, and the full analytical pipeline remains reproducible from source.
 
 ## Repository Structure
 
@@ -410,4 +424,4 @@ logs/pipeline_YYYYMMDD_HHMMSS.log
 - Business Intelligence Analysts use parent-level BLS market estimates.
 - The data is historical and national; it does not represent current regional job availability.
 - The project has no observed hiring-outcome labels and does not report predictive accuracy.
-- The Power BI dashboard remains pending until it is built and validated on Windows.
+- The Power BI report is a portfolio-oriented analytical artifact rather than a deployed production application.
