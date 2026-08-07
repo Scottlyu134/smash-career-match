@@ -20,9 +20,23 @@ This is a scoped analytical MVP, not a deployed hiring or career-advising platfo
 
 The completed Power BI report turns the pipeline outputs into a three-page interactive portfolio dashboard:
 
-1. **Executive Overview** — recommendation KPIs, occupation ranking, wage-versus-employment context, top-three recommendations, and rank-change stability.
-2. **Skill Gap Analysis** — occupation selection, priority skill gaps, matched skills, learner level versus O*NET importance, and skill-level detail.
-3. **Labor Market Comparison** — wage and employment trade-offs, rank stability across weighting scenarios, wage comparison, and technology importance by occupation.
+### Executive Overview
+
+Recommendation KPIs, occupation ranking, wage-versus-employment context, top-three recommendations, and rank-change stability.
+
+![CareerMatch Executive Overview](outputs/dashboard/executive-overview.png)
+
+### Skill Gap Analysis
+
+Occupation selection, priority skill gaps, matched skills, learner level versus O*NET importance, and skill-level detail.
+
+![CareerMatch Skill Gap Analysis](outputs/dashboard/skill-gap-analysis.png)
+
+### Labor Market Comparison
+
+Wage and employment trade-offs, rank stability across weighting scenarios, wage comparison, and technology importance by occupation.
+
+![CareerMatch Labor Market Comparison](outputs/dashboard/labor-market-comparison.png)
 
 ### Dashboard highlights
 
@@ -271,6 +285,10 @@ Technologies:
 ```text
 outputs/
 ├── career_match_report.md
+├── dashboard/
+│   ├── executive-overview.png
+│   ├── labor-market-comparison.png
+│   └── skill-gap-analysis.png
 ├── figures/
 │   ├── annual_median_wage_by_occupation.png
 │   ├── employment_by_occupation.png
